@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sitio web</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <ul>
+            <li><a href="#header">Inicio</a></li>
+            <li><a href="#introduccion">Bienvenidos</a></li>
+            <li><a href="#quienes-somos">Quiénes Somos</a></li>
+            <li><a href="#mercancias">Mercancías</a></li>
+            <li><a href="#preguntas-frecuentes">FAQ</a></li>
+        </ul>
+    </nav>
+    <div id="header">
+    <section id="header" class="seccion">
+        <h1>CIRCUITTUS</h1>
+       <center><img src="Placa Madre.jpg" alt="Logo de CIRCUITTUS"></center>
+    </div>
+
+
+    <section id="introduccion" class="seccion">
+        <h1>Bienvenidos</h1>
+        <p style="text-align: center;">en este sitio web, encontraras todo lo necesario acerca de nosotros, una compania que busca no solo lo mejor hacia el futuro sino tambien la efectividad en nuestros procesos actuales.
+            <br> fundada en 1985, CIRCUITTUS se ha dedicado a la investigacion y desarrollo de nuevas tecnologias en el campo de los circuitos electronicos. nuestro objetivo es ofrecer soluciones innovadoras que mejoren la eficiencia y sostenibilidad de la industria.
+        </p>
+    </section>
+
+   <section id="quienes-somos" class="seccion">
+    <h1>El equipo</h1>
+    <div class="equipo-columnas">
+        <div class="miembro">
+            <h4>javier lopez</h4>
+            <img src="empresario1.avif" alt="Javier Lopez">
+            <p>graduado en la utn, en la rama de sistemas y con mas de 15 anos de experiencia en el desarrollo de software, lopez lidera el projecto como el director y accionista principal de la empresa. el cree que sus investigaciones pueden contribuir a futuro de manera positiva. gracias a las nuevas tecnologias, ha logrado encontrar soluciones para nuevos metodos de fabricacion de placas de circuitos.</p>
+        </div>
+        <div class="miembro">
+            <h4>maria gomez</h4>
+            <img src="empresario2.jpg" alt="Maria Gomez">
+            <p>con una licenciatura en ingenieria electronica, gomez es la ingeniera principal del equipo. su experiencia en el diseno de circuitos y su pasion por la innovacion la convierten en un pilar fundamental del proyecto. ella ha trabajado en el desarrollo de nuevas tecnicas de fabricacion que prometen revolucionar la industria.</p>
+        </div>
+        <div class="miembro">
+            <h4>Niklas Hofmann</h4>
+            <img src="empresario3.jpg" alt="Niklas Hofmann">
+            <p>con apenas 28 anos y un doctorado en fisica aplicada, hofmann es el experto en materiales del equipo. su trabajo se centra en la investigacion de nuevos compuestos que puedan mejorar la eficiencia de los circuitos. gracias a su enfoque innovador, ha logrado importantes avances en la fabricacion de materiales mas sostenibles.</p>
+        </div>
+    </div>
+</section>
+
+    <section id="mercancias" class="seccion">
+        <h1>Nuestras Mercancías</h1>
+        <p style="text-align: center;">Ofrecemos una variedad de productos relacionados con la tecnología de circuitos. Desde placas de circuito personalizadas hasta componentes electrónicos de alta calidad, tenemos todo lo que necesitas para tus proyectos.</p>
+        <div class="mercancias-columnas">
+            <div class="mercancia">
+                <h2>Placas de Circuito Personalizadas</h2>
+                <p>Diseñamos y fabricamos placas de circuito adaptadas a tus necesidades específicas, garantizando calidad y precisión en cada detalle.</p>
+                <img src="placa base.jpeg" alt="Placa de Circuito Personalizada">
+            </div>
+            <div class="mercancia">
+                <h2>condensadores</h2>
+                <p>Ofrecemos una amplia gama de condensadores, ideales para diversas aplicaciones en circuitos electrónicos.</p>
+                <img src="condensadores.jpg" alt="Condensadores">
+            </div>
+            <div class="mercancia">
+                <h2>Resistencias</h2>
+                <p>Disponemos de resistencias de diferentes valores y potencias, ideales para todo tipo de proyectos electrónicos.</p>
+                <img src="Resistencias.jpg" alt="Resistencias">
+            </div>
+        </div>
+    </section>
+
+    <section id="preguntas-frecuentes" class="seccion">
+        <h1>Preguntas Frecuentes</h1>
+        <div class="pregunta">
+            <h4>¿Cuál es el tiempo de entrega de un pedido?</h4>
+            <p>El tiempo de entrega varía según el tipo de producto y la cantidad solicitada. Por lo general, los pedidos estándar se entregan en un plazo de 5 a 10 días hábiles.</p>
+        </div>
+        <div class="pregunta">
+            <h4>¿Ofrecen garantía en sus productos?</h4>
+            <p>Sí, todos nuestros productos cuentan con una garantía de 1 año contra defectos de fabricación.</p>
+        </div>
+        <div class="pregunta">
+            <h4>¿Puedo realizar un pedido personalizado?</h4>
+            <p>Por supuesto, ofrecemos servicios de diseño y fabricación a medida. Contáctanos para más información.</p>
+        </div>
+        <div>
+            <h4>¿Cómo puedo contactar con el servicio al cliente?</h4>
+            <p>Puedes contactar con nuestro servicio al cliente a través de nuestro numero de telefono (888-555-6942) o enviando un correo electrónico a soporte@circuittus.com</p>
+        </div>
+    </section>
+
+    <footer>
+        <p style="text-align: center;">&copy; 2025 CIRCUITTUS. Todos los derechos reservados. (created by Tomas Volpe)</p>
+    </footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Oculta todas las secciones excepto la primera (Inicio)
+    const secciones = document.querySelectorAll('.seccion');
+    secciones.forEach((sec, i) => {
+        sec.style.display = (i === 0) ? 'block' : 'none';
+    });
+
+    // Maneja los clics en la barra de navegación
+    document.querySelectorAll('.navbar a').forEach(link => {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            const id = this.getAttribute('href').replace('#', '');
+            secciones.forEach(sec => {
+                sec.style.display = (sec.id === id) ? 'block' : 'none';
+            });
+            // Opcional: desplaza la página al inicio
+            window.scrollTo(0, 0);
+        });
+    });
+});
+</script>
+
+
+</body>
+</html>
